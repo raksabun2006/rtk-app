@@ -1,5 +1,5 @@
 import { RootState } from "@/store/store";
-import { createSlice } from "@reduxjs/toolkit/react";
+import { createSlice } from "@reduxjs/toolkit";
 
 const initialValue ={
     value: 0
